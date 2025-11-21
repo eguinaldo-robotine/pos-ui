@@ -1,0 +1,5 @@
+module chopp_ui.styles
+singleton Colors 1.0 Colors.qml
+singleton Fonts 1.0 Fonts.qml
+singleton Spacing 1.0 Spacing.qml
+
